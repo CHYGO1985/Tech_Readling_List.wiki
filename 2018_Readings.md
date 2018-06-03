@@ -14,7 +14,11 @@
 2. << ECMAScript 6 Primer, 2nd edition >> (text in Chinese) 2016
 [Book Details](http://shop.oreilly.com/product/9780596517748.do)
 
-## Apr-May, 2018
+## Apr, 2018
+1. << Building Microservices: Designing Fine-Grained Systems>> (text in English) 2015
+[Book Details](http://shop.oreilly.com/product/0636920033158.do)
+
+## May, 2018
 1. << Beginning Node.js >> (text in English) 2014
 [Book Details](https://www.apress.com/us/book/9781484201886)
 
