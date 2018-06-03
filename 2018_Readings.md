@@ -18,3 +18,7 @@
 1. << Beginning Node.js >> (text in English) 2014
 [Book Details](https://www.apress.com/us/book/9781484201886)
 
+## June, 2018
+1. < React Redux Tutorial for Beginners: The Definitive Guide (2018) > (text in English) 2018
+[Online article](https://www.valentinog.com/blog/react-redux-tutorial-beginners/)
+
