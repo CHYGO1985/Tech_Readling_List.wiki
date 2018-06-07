@@ -1,6 +1,6 @@
 # 2018
 ## Jan-Feb, 2018
-1. << Principles of Distributed Database Systems, 3rd >> (Text in Chinese)
+1. << Principles of Distributed Database Systems, 3rd edition >> (Text in Chinese)
 [Book Details](https://www.springer.com/us/book/9781441988331)
 2. << Distributed System for Fun and Profit >> (text in English) 
 [Book Details](http://book.mixu.net/distsys/index.html)
@@ -25,4 +25,7 @@
 ## June, 2018
 1. < React Redux Tutorial for Beginners: The Definitive Guide (2018) > (text in English) 2018
 [Online article](https://www.valentinog.com/blog/react-redux-tutorial-beginners/)
-
+2. << Succeeding with Agile: Software Development Using Scrum, 1st edition >> (text in Chinese) 2010
+[Book Details](https://www.amazon.com/Succeeding-Agile-Software-Development-Using/dp/0321579364)
+3. << Kanban: Successful Evolutionary Change for Your Technology Business >> (text in Chinese) 2010
+[Book Details](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402)
