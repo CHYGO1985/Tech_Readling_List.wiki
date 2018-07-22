@@ -22,10 +22,14 @@
 1. << Beginning Node.js >> (text in English) 2014
 [Book Details](https://www.apress.com/us/book/9781484201886)
 
-## June, 2018
+## Jun, 2018
 1. < React Redux Tutorial for Beginners: The Definitive Guide (2018) > (text in English) 2018
-[Online article](https://www.valentinog.com/blog/react-redux-tutorial-beginners/)
+[Online Resource](https://www.valentinog.com/blog/react-redux-tutorial-beginners/)
 2. << Succeeding with Agile: Software Development Using Scrum, 1st edition >> (text in Chinese) 2010
 [Book Details](https://www.amazon.com/Succeeding-Agile-Software-Development-Using/dp/0321579364)
 3. << Kanban: Successful Evolutionary Change for Your Technology Business >> (text in Chinese) 2010
 [Book Details](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402)
+
+## Jul, 2018
+1. < The core knowledge of Java Concurrency > (text in Chinese) 2018
+[Online Resource] (https://gitbook.cn/gitchat/column/5a24fb14e3a13b7fc5933a44)
