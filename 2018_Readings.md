@@ -31,5 +31,5 @@
 [Book Details](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402)
 
 ## Jul, 2018
-1. < The core knowledge of Java Concurrency > (text in Chinese) 2018
+1. < The Core Knowledge of Java Concurrency > (text in Chinese) 2018
 [Online Resource] (https://gitbook.cn/gitchat/column/5a24fb14e3a13b7fc5933a44)
