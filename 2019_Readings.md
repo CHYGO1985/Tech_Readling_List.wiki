@@ -8,5 +8,5 @@ Windows Debugging Tools
 *  VMMap [channel 9](https://channel9.msdn.com/Shows/Defrag-Tools/Defrag-Tools-7-VMMap?term=vmmap&lang-en=true)
 
 # Jul
-1. << The Road to Learn React >> (text in English) [Book Details]https://www.amazon.com/Road-learn-React-pragmatic-React-js-ebook/dp/B077HJFCQX
+1. << The Road to Learn React >> (text in English) [Book Details](https://www.amazon.com/Road-learn-React-pragmatic-React-js-ebook/dp/B077HJFCQX)
 2. "Serverless Computing: The Big Picture" (in English) [Pluralsight Online Course] (https://app.pluralsight.com/library/courses/serverless-big-picture/table-of-contents)
